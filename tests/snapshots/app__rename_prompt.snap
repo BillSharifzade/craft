@@ -1,0 +1,28 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: craft.screen()
+---
+ main.rs ×                                        │ project
+   1 use std::io;                                 │ ▾ src
+   2                                              │   ▸ deep
+   3 fn main() {                                  │     main.rs
+   4     let total = add(1, 2);                   │   notes.txt
+   5     printl┌─ Rename ───────────────────────────────────────┐
+   6 }         │ New name for “notes.txt”                       │
+   7           │ notes.txt                                      │
+   8 fn add(a: │                                                │
+   9     a + b │                                                │
+  10 }         │   Rename     Cancel                            │
+  11           └────────────────────────────────────────────────┘
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+ src/main.rs                                       Ln 4, Col 1  Rust  UTF-8  LF

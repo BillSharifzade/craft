@@ -1,0 +1,28 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: craft.screen()
+---
+ main.rs ×   ┌─ Open file ───────────────────────────────────────┐
+   1 use std:│ in                                        4 files │
+   2         │ src/deep/inner.txt                                │
+   3 fn main(│ src/main.rs                                       │
+   4     let │                                                   │
+   5     prin│                                                   │
+   6 }       │                                                   │
+   7         │                                                   │
+   8 fn add(a│                                                   │
+   9     a + │                                                   │
+  10 }       │                                                   │
+  11         │                                                   │
+             │                                                   │
+             │                                                   │
+             │                                                   │
+             └───────────────────────────────────────────────────┘
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+ src/main.rs                                       Ln 4, Col 1  Rust  UTF-8  LF

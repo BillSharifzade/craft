@@ -1,0 +1,28 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: craft.screen()
+---
+ main.rs ×                                        │ project
+   1 use std::io;                                 │ ▾ src
+   2                                              │   ▸ deep
+   3 fn main() {                            ┌──────────────────────────────────┐
+   4     let total = add(1, 2);             │ Open                       Enter │
+   5     println!("{total}");               │──────────────────────────────────│
+   6 }                                      │ New file…                 Ctrl+N │
+   7                                        │ New folder…                   F7 │
+   8 fn add(a: i32, b: i32) -> i32 {        │──────────────────────────────────│
+   9     a + b                              │ Cut                       Ctrl+X │
+  10 }                                      │ Copy                      Ctrl+C │
+  11                                        │ Paste                     Ctrl+V │
+                                            │ Duplicate                 Ctrl+D │
+                                            │ Rename…                       F2 │
+                                            │ Move…                         F6 │
+                                            │──────────────────────────────────│
+                                            │ Copy path                  Alt+C │
+                                            │ Copy relative path   Alt+Shift+C │
+                                            │ Open containing folder     Alt+O │
+                                            │ Show hidden files              . │
+                                            │──────────────────────────────────│
+                                            │ Delete…                      Del │
+                                            │ Delete permanently…    Shift+Del │
+ src/main.rs                                └──────────────────────────────────┘

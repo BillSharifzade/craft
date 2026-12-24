@@ -1,0 +1,28 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: craft.screen()
+---
+ main.rs ×                                        │ project
+   1 use std::io;                                 │ ▾ src
+   2                                              │   ▸ deep
+   3 fn main() {                                  │     main.rs
+   4     let total = add(1, 2);                   │   notes.txt
+   5     println!("{total}");                     │   README.md
+   6 }                                            │
+   7                                              │
+   8 fn add(a: i32, b: i32) -> i32 {              │
+   9     a + b                                    │
+  10 }                                            │
+  11                                              │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+ Find    add           ‹   ›   ×  2 of 2          │
+ Replace               Replace   All              │
+ src/main.rs                                       Ln 8, Col 7  Rust  UTF-8  LF

@@ -1,0 +1,30 @@
+[package]
+name = "craft-fuzz"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[package.metadata]
+cargo-fuzz = true
+
+[workspace]
+
+[dependencies]
+craft-core = { path = "../crates/craft-core" }
+craft-fs = { path = "../crates/craft-fs" }
+craft-syntax = { path = "../crates/craft-syntax" }
+libfuzzer-sys = "0.4.13"
+
+[[bin]]
+name = "load"
+path = "fuzz_targets/load.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "highlight"
+path = "fuzz_targets/highlight.rs"
+test = false
+doc = false
+bench = false

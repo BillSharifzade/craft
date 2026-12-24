@@ -1,0 +1,24 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: "sample(\"\")?.screen()"
+---
+                                                  │ project
+                                                  │ ▸ src
+                                                  │   notes.txt
+                                                  │   README.md
+                                                  │
+                                                  │
+                                                  │
+                  Ctrl+P  open a file by name     │
+                  Ctrl+E  files or editor         │
+                  Ctrl+B  show or hide files      │
+                  Ctrl+N  new file                │
+                   Alt+M  menu                    │
+                  Ctrl+Q  quit                    │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+                                                  │
+ /project

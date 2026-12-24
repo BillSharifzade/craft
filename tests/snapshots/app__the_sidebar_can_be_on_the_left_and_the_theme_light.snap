@@ -1,0 +1,24 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: craft.screen()
+---
+ project                     │ a.txt ×
+   a.txt                     │   1 text
+                             │   2
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+                             │
+ a.txt                                       Ln 1, Col 1  Plain text  UTF-8  LF

@@ -1,0 +1,18 @@
+[package]
+name = "craft-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+ropey = { version = "1.6.1", default-features = false, features = ["simd"] }
+unicode-segmentation = "1.14.0"
+unicode-width = "0.2.3"
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+proptest = "1.12.0"

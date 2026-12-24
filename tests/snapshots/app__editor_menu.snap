@@ -1,0 +1,24 @@
+---
+source: crates/craft/../../tests/app.rs
+expression: craft.screen()
+---
+ main.rs ×                                        │ project
+   1 ┌──────────────────────┐                     │ ▾ src
+   2 │ Cut           Ctrl+X │                     │   ▸ deep
+   3 │ Copy          Ctrl+C │                     │     main.rs
+   4 │ Paste         Ctrl+V │);                   │   notes.txt
+   5 │ Delete           Del │                     │   README.md
+   6 │ Select all    Ctrl+A │                     │
+   7 │──────────────────────│                     │
+   8 │ Undo          Ctrl+Z │> i32 {              │
+   9 │ Redo          Ctrl+Y │                     │
+  10 │──────────────────────│                     │
+  11 │ Comment       Ctrl+/ │                     │
+     │ Indent           Tab │                     │
+     │ Unindent   Shift+Tab │                     │
+     │ Soft wrap      Alt+Z │                     │
+     │──────────────────────│                     │
+     │ Find…         Ctrl+F │                     │
+     │ Replace…      Ctrl+R │                     │
+     │ Go to line…   Ctrl+G │                     │
+ src/└──────────────────────┘                      Ln 4, Col 1  Rust  UTF-8  LF
