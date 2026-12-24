@@ -10,7 +10,7 @@ depends=('glibc' 'libgcc')
 optdepends=('xdg-utils: open the containing folder')
 makedepends=('cargo')
 conflicts=('craft-git') # an unrelated game that also installs /usr/bin/craft
-options=('!lto') # the release profile already does its own
+options=('!lto' '!debug') # the release profile does its own LTO and strips
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
 sha256sums=('0940956698b5855b59566960576e4129f2667f557009800c6c6fc1ea6849b08f')
 
