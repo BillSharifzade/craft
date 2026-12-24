@@ -1,18 +1,15 @@
-# Before publishing:
-# - set `url` to the project page; `source` expects a tag named v0.1.0 there,
-#   the way GitHub and Codeberg serve it
-# - choose a license
-# - run `updpkgsums`
+# Maintainer: BillSharifzade <https://github.com/BillSharifzade>
 pkgname=craft
 pkgver=0.1.0
 pkgrel=1
 pkgdesc='Terminal file manager and code editor'
 arch=('x86_64' 'aarch64')
-url='https://example.invalid/craft'
-license=('LicenseRef-unknown')
+url='https://github.com/BillSharifzade/craft'
+license=('MIT')
 depends=('glibc' 'libgcc')
 optdepends=('xdg-utils: open the containing folder')
 makedepends=('cargo')
+conflicts=('craft-git') # an unrelated game that also installs /usr/bin/craft
 options=('!lto') # the release profile already does its own
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
 sha256sums=('SKIP')
@@ -38,5 +35,8 @@ check() {
 package() {
   cd "$pkgname-$pkgver"
   install -Dm755 target/release/craft "$pkgdir/usr/bin/craft"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/craft/LICENSE"
+  install -Dm644 crates/craft-syntax/src/queries/LICENSE \
+    "$pkgdir/usr/share/licenses/craft/LICENSE-queries"
   install -Dm644 README.md "$pkgdir/usr/share/doc/craft/README.md"
 }

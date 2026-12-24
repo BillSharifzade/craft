@@ -100,3 +100,8 @@ cargo bench --bench budgets        # measures every performance budget
 Results of the last measurement are in [benches/RESULTS.md](benches/RESULTS.md).
 Adding a language takes a grammar crate, a query file in
 `crates/craft-syntax/src/queries/` and one line in `registry.rs`.
+
+## License
+
+[MIT](LICENSE). The highlight queries are adapted from the grammar projects listed
+in [their own license file](crates/craft-syntax/src/queries/LICENSE).
